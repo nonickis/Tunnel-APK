@@ -41,11 +41,11 @@
 
 | Файл | Для чего | Размер | SHA-256 |
 | --- | --- | ---: | --- |
-| [Tunnel-android-arm64.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/Tunnel-android-arm64.apk) | Tunnel для современных телефонов (64 бита) | 26 954 130 | `48e6aa65b955d802d4f06674d46cddc6d0a987131a85c4c527b441a2e1d03cb5` |
-| [Tunnel-android-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/Tunnel-android-armv7a.apk) | Tunnel для 32-битных телефонов (например  Qin F22) и Android TV | 25 490 002 | `6e229c9858bc82a57af38cb43dc348abe03b3011188654be05d2c500918b0142` |
+| [Tunnel-android-arm64.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/Tunnel-android-arm64.apk) | Tunnel для современных телефонов (64 бита) | 26 953 694 | `be870752dd627fc279af74600a425c71f7163291a6a64735e97463f763032aec` |
+| [Tunnel-android-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/Tunnel-android-armv7a.apk) | Tunnel для 32-битных телефонов (например  Qin F22) и Android TV | 25 489 566 | `4469b70459903d5837b54e77a9c936e3332b35278ee42acec10bb2aa3ddbb850` |
 | [WAP-Tunnel-android-arm64.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/WAP-Tunnel-android-arm64.apk) | WAP Tunnel для современных телефонов (64 бита) | 20 716 490 | `258e90c76da4e0fccb80b68683576e7d876b3a1e7e5b70f44eb82286dbb91861` |
 | [WAP-Tunnel-android-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/WAP-Tunnel-android-armv7a.apk) | WAP Tunnel для 32-битных телефонов (например, Qin F22) | 19 572 664 | `d91a5cee51a041d115b2da090e85a2d6cdfea6e60c97e8bc267c368f3ec85f72` |
-| [Tunnel-F22-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/Tunnel-F22-armv7a.apk) | Tunnel F22 для Qin F22 (32 бита): крупное меню и управление кнопками | 25 490 062 | `fc59cae8d4eb22f1bbaab7b853ff336de7c221069dc216bc6e12e0e789cdbba1` |
+| [Tunnel-F22-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/Tunnel-F22-armv7a.apk) | Tunnel F22 для Qin F22 (32 бита): крупное меню и управление кнопками | 25 489 626 | `bb5254d96da009df6f01cb2c0e6da113b51fba1f739cb2e0e1946b901693b867` |
 | [WAP-Tunnel-F22-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/WAP-Tunnel-F22-armv7a.apk) | WAP Tunnel F22 для Qin F22 (32 бита): крупное меню и управление кнопками | 19 572 832 | `37e83f89b0c01b8a2f446da994c3af7a6b6d74a32fb2bbdbaf016da2f2e781c0` |
 
 ### Какой APK выбрать
