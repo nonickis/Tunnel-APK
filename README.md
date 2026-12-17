@@ -41,12 +41,12 @@
 
 | Файл | Для чего | Размер | SHA-256 |
 | --- | --- | ---: | --- |
-| [Tunnel-android-arm64.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/Tunnel-android-arm64.apk) | Tunnel для современных телефонов (64 бита) | 26 924 914 | `dccabd7bdd2b59c921aff3d15d9d190eda5e22f8d8338754d7440e03b20815e8` |
-| [Tunnel-android-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/Tunnel-android-armv7a.apk) | Tunnel для 32-битных телефонов (например, Qin F22) и Android TV | 25 460 782 | `a928a9ec39f30833045492b3e366b87ec37bbff5d57ff8445b05017c19c9124b` |
-| [WAP-Tunnel-android-arm64.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/WAP-Tunnel-android-arm64.apk) | WAP Tunnel для современных телефонов (64 бита) | 20 696 602 | `a64d8305043424feaa2281d0d6fd429533567e30bf342b5ac72539d450636429` |
-| [WAP-Tunnel-android-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/WAP-Tunnel-android-armv7a.apk) | WAP Tunnel для 32-битных телефонов (например, Qin F22) | 19 552 776 | `f9c3c3a4355973c2ae5564f2c487dce7a0262194c862fd1408600a10db1b3a1f` |
-| [Tunnel-F22-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/Tunnel-F22-armv7a.apk) | Tunnel F22 для Qin F22 (32 бита): крупное меню и управление кнопками | 25 479 378 | `0e92672474724fad8ac93c2f7fd5f443806e91f7a715ff07546692ba56057832` |
-| [WAP-Tunnel-F22-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/WAP-Tunnel-F22-armv7a.apk) | WAP Tunnel F22 для Qin F22 (32 бита): крупное меню и управление кнопками | 19 571 868 | `5047f62e45eb6642811f7d3f81ab8d6bacf776916666994f088d398f1800e1de` |
+| [Tunnel-android-arm64.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/Tunnel-android-arm64.apk) | Tunnel для современных телефонов (64 бита) | 26 949 798 | `b028c111e1414b0cb041bd8cecc4deb47e206496cd0761d84b9de863fc079ba2` |
+| [Tunnel-android-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/Tunnel-android-armv7a.apk) | Tunnel для 32-битных телефонов (например, Qin F22) и Android TV | 25 485 670 | `972e3533c4eb8454e7fd3d842ea3a1873b21e65a34594210fac0839081d478d7` |
+| [WAP-Tunnel-android-arm64.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/WAP-Tunnel-android-arm64.apk) | WAP Tunnel для современных телефонов (64 бита) | 20 716 490 | `258e90c76da4e0fccb80b68683576e7d876b3a1e7e5b70f44eb82286dbb91861` |
+| [WAP-Tunnel-android-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/WAP-Tunnel-android-armv7a.apk) | WAP Tunnel для 32-битных телефонов (например, Qin F22) | 19 572 664 | `d91a5cee51a041d115b2da090e85a2d6cdfea6e60c97e8bc267c368f3ec85f72` |
+| [Tunnel-F22-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/Tunnel-F22-armv7a.apk) | Tunnel F22 для Qin F22 (32 бита): крупное меню и управление кнопками | 25 485 734 | `f54c5c967544e7ecb746820f4ca5aa76095c244a3c3bab415f3dcaaf17f60570` |
+| [WAP-Tunnel-F22-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/WAP-Tunnel-F22-armv7a.apk) | WAP Tunnel F22 для Qin F22 (32 бита): крупное меню и управление кнопками | 19 572 832 | `37e83f89b0c01b8a2f446da994c3af7a6b6d74a32fb2bbdbaf016da2f2e781c0` |
 
 ### Какой APK выбрать
 
@@ -115,7 +115,7 @@ Tunnel — клиент: для CF Picker нужны свой VPS, домен в
 ### Общие возможности Tunnel
 
 - **Блокировка рекламы** — баннеры, вставки и счётчики не открываются.
-- **РФ — мимо VPN** — российские сайты и адреса идут напрямую с мобильной сети (`geoip:ru`).
+- **Маршрутизация** — «Всё через VPN», «РФ напрямую» (российские сайты и адреса идут с мобильной сети, `geoip:ru`) или «Белый список» (напрямую идут только сервисы из белого списка оператора, остальное через VPN).
 - **Раздельное туннелирование** — весь трафик через VPN, кроме выбранных приложений, или только выбранные приложения.
 - **Обход DPI** — фрагментация первых байт TLS-рукопожатия, чтобы провайдер не прочитал имя сервера (SNI). Пресеты как в zapret; можно задать свои длины и паузы. Для каждого пула правило своё.
 - **Режим XHTTP** — выбор способа отправки потока (в том числе `packet-up`).
