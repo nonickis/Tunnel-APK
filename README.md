@@ -37,15 +37,15 @@
 
 ## Скачать
 
-Все файлы лежат в [релизе v0.1.0](https://github.com/nonickis/Tunnel-APK/releases/tag/v0.1.0).
+APK **Tunnel** лежат в последнем релизе [v0.1.16](https://github.com/nonickis/Tunnel-APK/releases/tag/v0.1.16). **WAP Tunnel** и **Tunnel для Windows** — в [релизе v0.1.0](https://github.com/nonickis/Tunnel-APK/releases/tag/v0.1.0).
 
 | Файл | Для чего | Размер | SHA-256 |
 | --- | --- | ---: | --- |
-| [Tunnel-android-arm64.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/Tunnel-android-arm64.apk) | Tunnel для современных телефонов (64 бита) | 26 970 302 | `b3d041cb255420057296ee02e44187fc5cb917276471698865629e1061db6808` |
-| [Tunnel-android-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/Tunnel-android-armv7a.apk) | Tunnel для 32-битных телефонов (например  Qin F22) и Android TV | 25 506 174 | `500408f13b84d4d08867d070f6b22d6e6aaebf7a08cddc6446aa2f191e8633e9` |
+| [Tunnel-android-arm64.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.16/Tunnel-android-arm64.apk) | Tunnel для современных телефонов (64 бита) | 27 018 458 | `354b4fef181d1e82b548782ac565878b157d842347fa2807d78d2bc0ebc121f6` |
+| [Tunnel-android-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.16/Tunnel-android-armv7a.apk) | Tunnel для 32-битных телефонов (например  Qin F22) и Android TV | 25 554 330 | `48bc0f24902b6c6d9044397ad11b5053f7282aa6deb507ce02d9dba8b4dd23d2` |
 | [WAP-Tunnel-android-arm64.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/WAP-Tunnel-android-arm64.apk) | WAP Tunnel для современных телефонов (64 бита) | 20 716 490 | `258e90c76da4e0fccb80b68683576e7d876b3a1e7e5b70f44eb82286dbb91861` |
 | [WAP-Tunnel-android-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/WAP-Tunnel-android-armv7a.apk) | WAP Tunnel для 32-битных телефонов (например, Qin F22) | 19 572 664 | `d91a5cee51a041d115b2da090e85a2d6cdfea6e60c97e8bc267c368f3ec85f72` |
-| [Tunnel-F22-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/Tunnel-F22-armv7a.apk) | Tunnel F22 для Qin F22 (32 бита): крупное меню и управление кнопками | 25 506 222 | `32d42f1816133e129af88fbef04721e611085d5402ec3a7b4095c17d16a3b8c6` |
+| [Tunnel-F22-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.16/Tunnel-F22-armv7a.apk) | Tunnel F22 для Qin F22 (32 бита): крупное меню и управление кнопками | 25 554 362 | `194c1205b2808e791159de2d7ba05a67e648455a67b929e0cb53b34643d8cd9c` |
 | [Tunnel-windows.zip](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/Tunnel-windows.zip) | Tunnel для Windows (64 бита): распаковать и запустить `Tunnel.exe`, нужны права администратора | 37 925 793 | `edd8d47d862d5071985ebff1d325e0ddc7fc042cf5e584a168401ec54ddbacd8` |
 | [WAP-Tunnel-F22-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/WAP-Tunnel-F22-armv7a.apk) | WAP Tunnel F22 для Qin F22 (32 бита): крупное меню и управление кнопками | 19 572 832 | `37e83f89b0c01b8a2f446da994c3af7a6b6d74a32fb2bbdbaf016da2f2e781c0` |
 
@@ -65,7 +65,7 @@
 3. Запустите приложение. При первом подключении Android запросит разрешение на VPN (и уведомления) — их нужно выдать, иначе туннель не поднимется.
 4. Добавьте свои данные: ссылку `vless://…` / `trojan://…` / `vmess://…` / `ss://…` или подписку. Встроенных серверов в приложениях нет.
 
-Обновление — вручную: скачайте новый APK из Releases и установите поверх старого.
+Обновление прямо из приложения: **Настройки → Обновление → Проверить обновление**. Tunnel сам берёт новый APK из последнего релиза этого репозитория, сверяет SHA-256 и открывает установщик; профили и настройки сохраняются. Можно и по-старому: скачать APK из Releases и поставить поверх.
 
 ## Qin F22
 
@@ -111,7 +111,7 @@ Tunnel — клиент: для CF Picker нужны свой VPS, домен в
 
 ### Режим WAP в Tunnel
 
-Выход в сеть через wap-прокси МТС с телефона. Цепочка: wap-прокси МТС → выбранный сервер РФ для российских адресов и сайтов → выбранный зарубежный сервер для всего остального. Деление всегда автоматическое; списки доменов РФ и зарубежья можно править. Подробнее про настройку — в разделе [WAP Tunnel](#wap-tunnel): настройки точки доступа и серверов те же.
+Выход в сеть через wap-прокси МТС с телефона. Цепочка: wap-прокси МТС → выбранный сервер РФ для российских адресов и сайтов → выбранный зарубежный сервер для всего остального. Деление всегда автоматическое; списки доменов РФ и зарубежья можно править. Блокировка рекламы и списки маршрутов применяются сразу: цепочка пересобирается сама. После подключения приложение проверяет IP через цепочку и при сбое возвращает прежний зарубежный сервер. Подробнее про настройку — в разделе [WAP Tunnel](#wap-tunnel): настройки точки доступа и серверов те же.
 
 ### Общие возможности Tunnel
 
@@ -126,6 +126,9 @@ Tunnel — клиент: для CF Picker нужны свой VPS, домен в
 - **Личная подписка** — можно хранить пул адресов в своём Google Apps Script и получать персональную ссылку подписки для другого телефона или клиента.
 - **Ночной подбор по расписанию** — заранее подбирает адреса в текущей сети, потом на LTE, в два пула.
 - **Плитка быстрых настроек** в шторке Android.
+- **Настройки применяются сразу** — блокировка рекламы, маршрутизация, обход DPI, режим XHTTP и раздельное туннелирование по приложениям сами перезапускают ядро и пересоздают TUN. Переподключать VPN вручную не нужно.
+- **Проверка IP после подключения** — через 2–3 секунды после старта туннеля приложение делает реальный запрос через ядро. Если туннель не отвечает, IP не сменился или вышел не тот, показывается понятная ошибка, и приложение само возвращает прежний сервер.
+- **Обновление из приложения** — «Настройки → Обновление → Проверить обновление»: APK скачивается из последнего релиза на GitHub, сверяется по SHA-256 и передаётся системному установщику.
 
 ### Android TV
 
