@@ -2,7 +2,7 @@
 
 Готовые APK для Android: **Tunnel** на ядре Xray-core v26.11.9 с тремя режимами (**CF Picker**, **Tunnel**, **WAP**) и отдельное приложение **WAP Tunnel** для работы через wap-прокси МТС. Исходников здесь нет — только готовые сборки, инструкция и скриншоты.
 
-Оба приложения подстраиваются под маленький экран и крупный системный шрифт (1.5×, 2.0×). Для Qin F22 есть отдельные 32-битные сборки с крупным меню и управлением джойстиком и кнопками: `Tunnel-F22-armv7a.apk` и `WAP-Tunnel-F22-armv7a.apk`. Встроенных серверов, ключей и чужих подписок нет: серверы и профили вы добавляете свои.
+В Tunnel есть пошаговый режим новичка: при первом запуске приложение спрашивает задачу (CF Picker, Tunnel или WAP) и ведёт по шагам до подключения. Оба приложения подстраиваются под маленький экран и крупный системный шрифт (1.5×, 2.0×). Для Qin F22 есть отдельные 32-битные сборки с крупным меню и управлением джойстиком и кнопками: `Tunnel-F22-armv7a.apk` и `WAP-Tunnel-F22-armv7a.apk`. Встроенных серверов, ключей и чужих подписок нет: серверы и профили вы добавляете свои.
 
 ## Что внутри
 
@@ -46,15 +46,15 @@
 
 ## Скачать
 
-APK **Tunnel** лежат в последнем релизе [v0.1.43](https://github.com/nonickis/Tunnel-APK/releases/tag/v0.1.43). **WAP Tunnel** и **Tunnel для Windows** — в [релизе v0.1.0](https://github.com/nonickis/Tunnel-APK/releases/tag/v0.1.0).
+APK **Tunnel** лежат в последнем релизе [v0.1.44](https://github.com/nonickis/Tunnel-APK/releases/tag/v0.1.44). **WAP Tunnel** и **Tunnel для Windows** — в [релизе v0.1.0](https://github.com/nonickis/Tunnel-APK/releases/tag/v0.1.0).
 
 | Файл | Для чего | Размер | SHA-256 |
 | --- | --- | ---: | --- |
-| [Tunnel-android-arm64.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.43/Tunnel-android-arm64.apk) | Tunnel для современных телефонов (64 бита) | 27 089 062 | `fcbf26f80c4b4a220867509aa1a606bd94a7ee6bb8c6eaf7499feca3d76abb8e` |
-| [Tunnel-android-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.43/Tunnel-android-armv7a.apk) | Tunnel для 32-битных телефонов (например, Qin F22) и Android TV | 27 131 098 | `9e10fa03ba262d503528309e0d1128ea39c02f8462e9ca1e50b681a4425495ab` |
+| [Tunnel-android-arm64.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.44/Tunnel-android-arm64.apk) |Tunnel для современных телефонов (64 бита)| 27 165 790 | `e0bb7db6bf1abfeb99bbfd8a4c9de412a8b131694f8bb78b4a01a65863336886` |
+| [Tunnel-android-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.44/Tunnel-android-armv7a.apk) |Tunnel для 32-битных телефонов (например, Qin F22) и Android TV| 27 207 826 | `8b968d11ae2947e2e079844fbab390264daad9cddf0eb7229093564359bc1c89` |
 | [WAP-Tunnel-android-arm64.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/WAP-Tunnel-android-arm64.apk) | WAP Tunnel для современных телефонов (64 бита) | 20 716 490 | `258e90c76da4e0fccb80b68683576e7d876b3a1e7e5b70f44eb82286dbb91861` |
 | [WAP-Tunnel-android-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/WAP-Tunnel-android-armv7a.apk) | WAP Tunnel для 32-битных телефонов (например, Qin F22) | 19 572 664 | `d91a5cee51a041d115b2da090e85a2d6cdfea6e60c97e8bc267c368f3ec85f72` |
-| [Tunnel-F22-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.43/Tunnel-F22-armv7a.apk) | Tunnel F22 для Qin F22 (32 бита): крупное меню и управление кнопками | 27 131 126 | `bd006f7c39c26d5fb412ea86c285326dad350f7644728c493c34287b407a8020` |
+| [Tunnel-F22-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.44/Tunnel-F22-armv7a.apk) |Tunnel F22 для Qin F22 (32 бита): крупное меню и управление кнопками| 27 207 902 | `d7a8745d0d70150fd5443c612e3253128e6c93197b5ec2f8d8f4b4d6012b83dc` |
 | [Tunnel-windows.zip](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/Tunnel-windows.zip) | Tunnel для Windows (64 бита): распаковать и запустить `Tunnel.exe`, нужны права администратора | 37 925 793 | `edd8d47d862d5071985ebff1d325e0ddc7fc042cf5e584a168401ec54ddbacd8` |
 | [WAP-Tunnel-F22-armv7a.apk](https://github.com/nonickis/Tunnel-APK/releases/download/v0.1.0/WAP-Tunnel-F22-armv7a.apk) | WAP Tunnel F22 для Qin F22 (32 бита): крупное меню и управление кнопками | 19 572 832 | `37e83f89b0c01b8a2f446da994c3af7a6b6d74a32fb2bbdbaf016da2f2e781c0` |
 
@@ -82,12 +82,24 @@ APK **Tunnel** лежат в последнем релизе [v0.1.43](https://g
 
 - На старте — меню крупными строками. Стрелки вверх/вниз переводят фокус, **OK** открывает раздел, цифры **1–N** открывают раздел сразу, **Назад** возвращает из раздела в меню.
 - В Tunnel F22 строка режима и клавиша **\*** переключают режим: CF Picker → Tunnel → WAP. В шапке видно текущий режим.
+- В меню Tunnel F22 есть «Мастер настройки» — пошаговый режим новичка под кнопки, «Сменить задачу» и «Опытный режим: все вкладки».
 - В WAP Tunnel F22 в меню три раздела: «Связь», «Серверы», «Настройки» (цифры 1–3).
 - В полях ввода **OK** начинает и завершает ввод, **Назад** выходит из ввода без потери фокуса; буквы и цифры набираются штатной клавиатурой Qin.
 - Нужный элемент всегда обведён рамкой фокуса; диалоги открываются на весь экран.
 - Пакеты `com.dontpanicma.cfpicker.f22` и `com.dontpanicma.wap.f22` не пересекаются с обычными приложениями — можно ставить всё вместе.
 
 ## Tunnel
+
+### Режим новичка
+
+При первом запуске на телефоне открывается пошаговый мастер. В шапке есть кнопки «Другая задача» и «Опытный».
+
+- **Шаг 0 — выбор задачи:** CF Picker, Tunnel или WAP.
+- **CF Picker:** профиль → пулы → подбор → обход DPI → раздельное туннелирование → реклама → подключение. Можно собрать несколько пулов (например, для Wi-Fi и SIM). Подбор идёт сеткой 10 подсетей по 30 адресов, стабильность по 8 адресов на подсеть обязательна. Вместо кучи параметров — простой счётчик: сколько шагов осталось, примерное время и число стабильных адресов. Для обхода DPI мастер рекомендует пресет alt11. Российские приложения находятся автоматически и идут мимо VPN.
+- **Tunnel:** автовыбор сервера → раздельное туннелирование (если ещё не настроено) → обход DPI → подключение.
+- **WAP:** инструкция по точке доступа → импорт конфигов → подключение.
+- **Qin F22:** мастер тоже работает, управление кнопками и джойстиком; в меню есть «Мастер настройки», «Сменить задачу» и «Опытный режим: все вкладки».
+- **Опытный режим:** обычные вкладки; вернуться в мастер можно через «Режим → Пошаговый мастер» (на F22 — «Мастер настройки (по шагам)»).
 
 ### Режим CF Picker
 
